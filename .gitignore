@@ -1,7 +1,15 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
+# IDE
+.vscode/
+.qoda/
+
+# Git
+.gitignore
+
 # dependencies
 node_modules/
+
 
 # Expo
 .expo/
@@ -17,6 +25,8 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+android/
+./android
 
 # Metro
 .metro-health-check*
@@ -31,9 +41,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
 *.tsbuildinfo
 
 app-example
+google-services.json
